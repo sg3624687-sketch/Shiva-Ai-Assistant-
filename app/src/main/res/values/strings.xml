@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Shiva AI</string>
+    <string name="shiva_bubble_channel_name">Shiva AI Floating Bubble</string>
+    <string name="shiva_bubble_channel_desc">Keeps Shiva AI ready as a floating voice pill over other apps.</string>
+    <string name="shiva_bubble_notif_title">Shiva AI active hai</string>
+    <string name="shiva_bubble_notif_text">Tap bubble to talk to Shiva anytime.</string>
+    <string name="shiva_assist_label">Shiva AI Assistant</string>
+    <string name="search_hint_features">Dhundo (jaise: bluetooth, qr, video)</string>
+    <string name="search_hint_drawer">Settings me dhundo</string>
+    <string name="home_ask_placeholder">Shiva se kuch bhi poochho...</string>
+    <string name="cd_shiva_avatar">Shiva AI companion avatar</string>
+    <string name="cd_menu_button">Open navigation drawer</string>
+    <string name="cd_notifications_button">Open activity notifications</string>
+    <string name="cd_attach_photo">Attach photo for Vision AI</string>
+    <string name="cd_send_message">Send message to Shiva</string>
+    <string name="cd_voice_orb">Talk to Shiva AI by voice</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="foreground_service_special_use_desc">User-enabled floating assistant bubble overlay for quick voice access to Shiva AI.</string>
+</resources>

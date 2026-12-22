@@ -1,0 +1,6 @@
+{
+  "name": "Shiva AI",
+  "description": "Your Hinglish voice-first Android companion assistant powered by Gemini AI, 10 switchable voices, real phone actions, floating bubble overlay, personal memory vault, and 171 searchable features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
